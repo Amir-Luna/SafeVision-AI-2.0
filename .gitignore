@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+datasets/
+fuentes/
+runs/
+registros/
+evidencias/
+*.db
+*.zip
